@@ -60,16 +60,6 @@ Xor-And-Gate-nand2tetris-project/
 | ![Project screenshot 456](Screenshot%20%28456%29.png) | ![Project screenshot 457](Screenshot%20%28457%29.png) |
 | ![Project screenshot 458](Screenshot%20%28458%29.png) | ![Project screenshot 459](Screenshot%20%28459%29.png) |
 
-## Project Classification
-
-| Attribute | Classification |
-| --- | --- |
-| Domain | Computer Engineering |
-| Category | Computer Architecture |
-| Specialization | Digital Logic Design |
-| Project Type | Educational Hardware Design |
-| Complexity | Foundational |
-| Primary Language | Nand2Tetris HDL |
 
 **Topics:** `computer-architecture`, `digital-logic`, `hardware-description-language`, `hdl`, `nand2tetris`, `boolean-algebra`, `logic-gates`, `combinational-logic`
 
